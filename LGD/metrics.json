@@ -1,0 +1,63 @@
+{
+  "source": "Salidas guardadas en LGD/notebooks/04_lgd_model.ipynb, 05_validation.ipynb y 06_monitoring.ipynb",
+  "n_train": 1453,
+  "n_test": 364,
+  "champion_model": "Fractional Logit GLM (LTV, purpose1)",
+  "challenger_model": "XGBoost Regressor",
+  "benchmark_model": "Linear Regression (OLS)",
+  "metrics": {
+    "baseline_mean": {
+      "mae": 0.3133,
+      "rmse": 0.359,
+      "r2": -0.0011,
+      "medae": 0.2945,
+      "bias": -0.0117,
+      "out_of_bounds_pct": 0.0
+    },
+    "linear_ols": {
+      "mae": 0.2693,
+      "rmse": 0.3281,
+      "r2": 0.1637,
+      "medae": 0.2199,
+      "bias": -0.0127,
+      "out_of_bounds_pct": 0.0
+    },
+    "fractional_logit_champion": {
+      "mae": 0.2683,
+      "rmse": 0.3281,
+      "r2": 0.1636,
+      "medae": 0.2179,
+      "bias": -0.0126,
+      "out_of_bounds_pct": 0.0,
+      "bounded_guarantee": true
+    },
+    "two_stage_hurdle": {
+      "mae": 0.268,
+      "rmse": 0.328,
+      "r2": 0.1645,
+      "medae": 0.2192,
+      "bias": -0.0151,
+      "out_of_bounds_pct": 0.0
+    },
+    "xgboost_challenger": {
+      "mae": 0.2659,
+      "rmse": 0.3302,
+      "r2": 0.153,
+      "medae": 0.1968,
+      "bias": -0.0104,
+      "out_of_bounds_pct": 0.0
+    }
+  },
+  "stability_psi": {
+    "ltv_psi": 0.0255,
+    "predicted_lgd_psi": 0.05,
+    "status": "STABLE",
+    "note": "Particion aleatoria train/test, no temporal"
+  },
+  "stress_testing": {
+    "baseline_lgd": 0.3163,
+    "downturn_10pct_drop": 0.3469,
+    "downturn_20pct_drop": 0.3855,
+    "downturn_30pct_drop": 0.4347
+  }
+}

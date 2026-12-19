@@ -1,0 +1,59 @@
+{
+  "source": "Salidas guardadas en CCF/notebooks/04_ccf_model.ipynb, 05_validation.ipynb y 06_monitoring.ipynb",
+  "data": "Cartera revolvente SINTETICA generada con CCF/src/generator.py (semilla 42)",
+  "portfolio_accounts": 15000,
+  "defaulted_accounts": 1255,
+  "n_train": 1004,
+  "n_test": 251,
+  "champion_model": "Fractional Logit GLM",
+  "challenger_model": "XGBoost Regressor",
+  "regulatory_benchmark": "Factor fijo (75% tarjetas / 50% otras lineas)",
+  "metrics": {
+    "regulatory_fixed": {
+      "leq_mae": 0.246,
+      "leq_rmse": 0.295,
+      "leq_r2": -0.658,
+      "total_ead_bias": -89821.69,
+      "total_ead_bias_pct": -5.0,
+      "ead_dollar_mae": 825.35
+    },
+    "historical_mean": {
+      "leq_mae": 0.189,
+      "leq_rmse": 0.23,
+      "leq_r2": -0.006,
+      "total_ead_bias": 20016.24,
+      "total_ead_bias_pct": 1.11,
+      "ead_dollar_mae": 661.99
+    },
+    "fractional_logit_champion": {
+      "leq_mae": 0.182,
+      "leq_rmse": 0.217,
+      "leq_r2": 0.104,
+      "total_ead_bias": -13970.41,
+      "total_ead_bias_pct": -0.78,
+      "ead_dollar_mae": 644.04,
+      "bounded_guarantee": true
+    },
+    "xgboost_challenger": {
+      "leq_mae": 0.174,
+      "leq_rmse": 0.208,
+      "leq_r2": 0.174,
+      "total_ead_bias": -11718.58,
+      "total_ead_bias_pct": -0.65,
+      "ead_dollar_mae": 629.61
+    }
+  },
+  "ecl_impact": {
+    "total_exposure_regulatory": 1756849.35,
+    "total_exposure_model": 1782018.61,
+    "total_ecl_regulatory": 213363.52,
+    "total_ecl_model": 216489.76,
+    "ecl_difference": 3126.24,
+    "ecl_difference_pct": 1.47
+  },
+  "stability_psi": {
+    "utilization_psi": 0.0836,
+    "status": "STABLE",
+    "note": "Particion aleatoria train/test, no temporal"
+  }
+}
